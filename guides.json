@@ -1,0 +1,164 @@
+{
+  "guides": [
+    {
+      "id": 1,
+      "title": "How to Record Test Marks",
+      "category": "Teachers",
+      "tags": ["marks", "tests", "recording", "submission"],
+      "content": "<strong>Step-by-step guide to record test marks:</strong><br/><br/>1. Click on <strong>Submissions</strong> tab after login<br/>2. Click <strong>+ New Submission</strong> button<br/>3. Select your <strong>Subject</strong> and <strong>Class</strong><br/>4. Choose <strong>Assessment Type: Test</strong><br/>5. Select the <strong>Test Label</strong> (Monthly Test 1, 2, etc)<br/>6. Enter each student's mark (out of the Test Max set in Settings)<br/>7. Click <strong>Submit for Review</strong><br/><br/><strong>Note:</strong> Head Teacher must approve before marks are locked. You can edit before approval.",
+      "role": "teacher"
+    },
+    {
+      "id": 2,
+      "title": "How to Record Exam Marks",
+      "category": "Teachers",
+      "tags": ["marks", "exam", "recording", "end of term"],
+      "content": "<strong>Recording end-of-term exam marks:</strong><br/><br/>1. Go to <strong>Submissions</strong><br/>2. Click <strong>+ New Submission</strong><br/>3. Select your <strong>Subject</strong> and <strong>Class</strong><br/>4. Choose <strong>Assessment Type: Exam</strong><br/>5. Marks must be out of the <strong>Exam Max</strong> set in your school Settings<br/>6. Enter all student marks carefully<br/>7. Click <strong>Submit for Review</strong><br/><br/><strong>Important:</strong> Once Head Teacher approves exam marks for a term, they cannot be re-submitted unless the Head Teacher rejects them or releases the term.",
+      "role": "teacher"
+    },
+    {
+      "id": 3,
+      "title": "My Submission Was Rejected - What Now?",
+      "category": "Teachers",
+      "tags": ["rejected", "resubmit", "marks", "head teacher"],
+      "content": "<strong>If your marks submission is rejected:</strong><br/><br/>1. Check the <strong>Submissions</strong> tab for the <strong>REJECTED</strong> badge<br/>2. Click on the rejected submission to see details<br/>3. Review the feedback from your Head Teacher<br/>4. Click <strong>Resubmit</strong> to fix and send again<br/>5. Head Teacher will review the new submission<br/><br/><strong>Common rejection reasons:</strong><br/>• Marks exceed the Test/Exam Max<br/>• Missing marks for some students<br/>• Wrong assessment type selected<br/>• Duplicate submission for same period",
+      "role": "teacher"
+    },
+    {
+      "id": 4,
+      "title": "Understanding Submission Status",
+      "category": "Teachers",
+      "tags": ["status", "submission", "pending", "approved"],
+      "content": "<strong>Submission statuses explained:</strong><br/><br/><strong>📋 PENDING</strong> - Head Teacher hasn't reviewed yet<br/><strong>✅ APPROVED</strong> - Marks are locked and will appear on report cards<br/><strong>❌ REJECTED</strong> - Head Teacher found an issue; click to resubmit<br/><strong>🔒 LOCKED</strong> - Term has been released; cannot resubmit (must request Head Teacher to release term)<br/><br/><strong>Timeline:</strong> Submit → Pending (HT reviews) → Approved (shows on reports)",
+      "role": "teacher"
+    },
+    {
+      "id": 5,
+      "title": "Verify & Approve Marks (Head Teacher)",
+      "category": "Head Teachers",
+      "tags": ["verify", "approve", "marks", "review"],
+      "content": "<strong>As Head Teacher, your role in the Verify tab:</strong><br/><br/>1. Go to <strong>Verify</strong> tab<br/>2. Click on a <strong>PENDING</strong> submission<br/>3. <strong>Review</strong> the marks submitted by teacher:<br/>   • Check for accuracy<br/>   • Verify marks are within Test/Exam Max<br/>   • Confirm all students are included<br/>4. Click <strong>Approve</strong> to lock marks (will appear on reports)<br/>5. OR click <strong>Reject</strong> with feedback for teacher to fix<br/><br/><strong>Important:</strong> Once approved, marks are locked until term is released.",
+      "role": "headteacher"
+    },
+    {
+      "id": 6,
+      "title": "Generate Term Report Cards",
+      "category": "Head Teachers",
+      "tags": ["reports", "cards", "term", "generate"],
+      "content": "<strong>Creating Term report cards:</strong><br/><br/>1. Ensure <strong>ALL</strong> marks for the term are APPROVED in Verify tab<br/>2. Click <strong>Class Locks</strong> to see which classes are ready<br/>3. Click <strong>Approve Class Record Sheet</strong> for each class (this unlocks report generation)<br/>4. Go to <strong>Archives</strong> tab<br/>5. Click <strong>+ Generate Report</strong><br/>6. Select <strong>Term Report Card</strong><br/>7. Choose the <strong>Class</strong> and <strong>Term</strong><br/>8. System generates cards for all students in PDF format<br/><br/><strong>Note:</strong> Reports include cumulative totals from previous terms.",
+      "role": "headteacher"
+    },
+    {
+      "id": 7,
+      "title": "Generate Annual Report Cards",
+      "category": "Head Teachers",
+      "tags": ["reports", "annual", "yearly", "all terms"],
+      "content": "<strong>Creating Annual report cards (end of year):</strong><br/><br/>1. All 3 terms must be completed and approved<br/>2. Approve the class record sheet one final time in <strong>Class Locks</strong><br/>3. Go to <strong>Archives</strong><br/>4. Click <strong>+ Generate Report</strong><br/>5. Select <strong>Annual Report Card</strong><br/>6. Choose the <strong>Class</strong><br/>7. System generates annual cards showing all 3 terms + annual rank<br/><br/><strong>Annual reports show:</strong> Term 1, Term 2, Term 3 performance + Overall yearly percentage & rank",
+      "role": "headteacher"
+    },
+    {
+      "id": 8,
+      "title": "Understanding Class Locks & Record Sheet Approval",
+      "category": "Head Teachers",
+      "tags": ["class locks", "approval", "record sheet"],
+      "content": "<strong>What are Class Locks?</strong><br/><br/>A <strong>Class Lock</strong> is your approval that all marks for a class in a term are verified and correct before report cards can be generated.<br/><br/><strong>How it works:</strong><br/>1. You review all APPROVED submissions for the class<br/>2. In <strong>Class Locks</strong> tab, you click <strong>Approve Class Record Sheet</strong><br/>3. This gives you permission to generate that class's report<br/>4. System prevents report generation without this lock (safety feature)<br/><br/><strong>Note:</strong> You can unlock and re-approve if needed until the term is released.",
+      "role": "headteacher"
+    },
+    {
+      "id": 9,
+      "title": "What Happens When I Release a Term?",
+      "category": "Head Teachers",
+      "tags": ["release", "term", "new term", "clear"],
+      "content": "<strong>Releasing a term clears the queue for new marks:</strong><br/><br/>1. After you generate the term report, go to <strong>Settings</strong><br/>2. Click <strong>Release for New Term</strong><br/>3. All pending submissions for that term are cleared<br/>4. Update the <strong>Current Term</strong> setting to the next term (e.g., Term 1 → Term 2)<br/><br/><strong>What persists after release:</strong><br/>✅ Report archives (visible in Archives tab)<br/>✅ Student records<br/>✅ Teacher assignments<br/><br/><strong>What is cleared:</strong><br/>❌ Submissions queue (so teachers can start fresh)<br/><br/><strong>Use this workflow:</strong> Generate Report → Release Term → Update Settings → Teachers submit new term marks",
+      "role": "headteacher"
+    },
+    {
+      "id": 10,
+      "title": "How to Reset My Password",
+      "category": "General",
+      "tags": ["password", "login", "reset", "forgot"],
+      "content": "<strong>If you forgot your password:</strong><br/><br/>1. On the <strong>Login</strong> screen, click <strong>Can't remember your password?</strong><br/>2. Enter your <strong>registered email</strong><br/>3. Click <strong>Send Code</strong><br/>4. Check your email for a 6-digit verification code<br/>5. Paste the code into the system<br/>6. Enter your <strong>new password</strong><br/>7. Click <strong>Reset Password</strong><br/><br/><strong>Note:</strong> Code expires after 5 minutes. Request a new one if needed.",
+      "role": ""
+    },
+    {
+      "id": 11,
+      "title": "What Are the System Requirements?",
+      "category": "General",
+      "tags": ["requirements", "browser", "device", "internet"],
+      "content": "<strong>PatricED AMIS works on:</strong><br/><br/><strong>📱 Devices:</strong><br/>• Computers (Windows, Mac, Linux)<br/>• Tablets (iPad, Android)<br/>• Smartphones (iPhone, Android)<br/><br/><strong>🌐 Browsers:</strong><br/>• Chrome (recommended)<br/>• Firefox<br/>• Safari<br/>• Edge<br/><br/><strong>📡 Internet:</strong><br/>• Online mode: Active internet required<br/>• Offline mode: Limited functionality (marks can be recorded offline, synced when back online)<br/><br/><strong>⚙️ Recommended:</strong> Desktop/laptop + Chrome for best performance",
+      "role": ""
+    },
+    {
+      "id": 12,
+      "title": "Understanding Offline Mode",
+      "category": "General",
+      "tags": ["offline", "internet", "sync", "connection"],
+      "content": "<strong>How offline mode works:</strong><br/><br/><strong>✅ You CAN do offline:</strong><br/>• View saved marks and reports<br/>• Record new marks locally<br/>• Search through archived reports<br/>• Read system guides<br/><br/><strong>❌ You CANNOT do offline:</strong><br/>• Login (requires connection first)<br/>• Submit marks to Head Teacher<br/>• Approve submissions (HT only)<br/>• Generate new reports<br/><br/><strong>Auto-sync:</strong> When internet returns, all your offline marks automatically sync to the school database.<br/><br/><strong>Tip:</strong> Record all marks while offline, submit when you're back online.",
+      "role": ""
+    },
+    {
+      "id": 13,
+      "title": "How to Configure School Settings",
+      "category": "Head Teachers",
+      "tags": ["settings", "term", "school name", "configuration"],
+      "content": "<strong>School Settings are configured by Head Teacher only:</strong><br/><br/>1. Click <strong>Settings</strong><br/>2. Update:<br/>   • <strong>School Name</strong> (locked after first registration)<br/>   • <strong>Current Term</strong> (1, 2, or 3)<br/>   • <strong>Province / District / Sector</strong><br/>   • <strong>Test Max</strong> (per subject - max marks for monthly tests)<br/>   • <strong>Exam Max</strong> (per subject - max marks for end-of-term exam)<br/>   • <strong>Assessment Type</strong> (Monthly or Continuous)<br/>3. Click <strong>Save Settings</strong><br/><br/><strong>Important:</strong> Test/Exam Max must match what you tell teachers. Change these BEFORE teachers start submitting marks.",
+      "role": "headteacher"
+    },
+    {
+      "id": 14,
+      "title": "Managing Teacher Assignments",
+      "category": "Head Teachers",
+      "tags": ["teachers", "assignments", "subjects", "classes"],
+      "content": "<strong>As Head Teacher, you assign which teacher teaches what:</strong><br/><br/>1. Go to <strong>Teachers</strong> tab<br/>2. Click on a teacher's name<br/>3. Select <strong>Add Assignment</strong><br/>4. Choose:<br/>   • Subject (English, Math, Science, etc)<br/>   • Class (Primary 1, 2, 3, etc)<br/>5. Click <strong>Assign</strong><br/><br/><strong>Important:</strong> Teachers can ONLY submit marks for subjects & classes you assign them. This prevents cross-subject/class errors.<br/><br/><strong>To remove assignment:</strong> Click the assignment in their profile → <strong>Remove</strong>",
+      "role": "headteacher"
+    },
+    {
+      "id": 15,
+      "title": "Viewing & Downloading Report Archives",
+      "category": "Head Teachers",
+      "tags": ["archives", "reports", "download", "history"],
+      "content": "<strong>Access previously generated reports:</strong><br/><br/>1. Go to <strong>Archives</strong> tab<br/>2. View all generated reports organized by:<br/>   • Class<br/>   • Term (1, 2, 3, Annual)<br/>   • Date generated<br/>3. Click on a report to <strong>Preview</strong> or <strong>Download as PDF</strong><br/><br/><strong>Archives keep:</strong> All term reports + Annual reports (cumulative)<br/><br/><strong>Search:</strong> Use filters to find specific class/term quickly<br/><br/><strong>Share:</strong> Download and email reports to parents or officials",
+      "role": "headteacher"
+    },
+    {
+      "id": 16,
+      "title": "Understanding Report Card Layout (Ministry Compliant)",
+      "category": "General",
+      "tags": ["reports", "layout", "format", "grades"],
+      "content": "<strong>PatricED report cards follow Rwanda Ministry of Education format:</strong><br/><br/><strong>📋 Header:</strong><br/>• Republic of Rwanda banner<br/>• School name, province, district, sector<br/>• Student name, class, term<br/><br/><strong>📊 Main section:</strong><br/>• One row per subject<br/>• Columns: Test (TS), Exam (EX), Total (TOT), Grade (GR)<br/>• Shown for each term + Annual<br/><br/><strong>📈 Summary rows:</strong><br/>• Total marks per term<br/>• Percentage per term<br/>• Class rank per term<br/>• Overall annual rank<br/><br/><strong>✍️ Signatures:</strong><br/>• Class Teacher, Head Teacher, Parent/Guardian<br/><br/><strong>🔐 QR Code:</strong> Verifies report authenticity",
+      "role": ""
+    },
+    {
+      "id": 17,
+      "title": "How Grades Are Calculated",
+      "category": "General",
+      "tags": ["grades", "percentage", "ranking", "calculation"],
+      "content": "<strong>Grade calculation steps:</strong><br/><br/>1. <strong>Per-subject grade:</strong> (Test + Exam) ÷ (Test Max + Exam Max) × 100%<br/>2. <strong>Class rank:</strong> Student's percentage compared to all students in class<br/>3. <strong>Letter grade:</strong> A (90-100%), B (80-89%), C (70-79%), D (60-69%), E (50-59%), F (<50%)<br/><br/><strong>Example:</strong><br/>• English: Test 15/20 + Exam 35/40 = 50/60 = 83% = Grade B, Rank 3<br/>• Math: Test 18/20 + Exam 38/40 = 56/60 = 93% = Grade A, Rank 1<br/><br/><strong>Note:</strong> Percentages and ranks are calculated automatically by the system.",
+      "role": ""
+    },
+    {
+      "id": 18,
+      "title": "Troubleshooting: Marks Not Appearing on Report",
+      "category": "General",
+      "tags": ["troubleshoot", "marks missing", "not showing", "help"],
+      "content": "<strong>If a student's marks don't show on their report:</strong><br/><br/><strong>Check 1: Is the submission APPROVED?</strong><br/>• Go to Verify tab<br/>• Look for your submission<br/>• Status must be ✅ APPROVED (not PENDING)<br/><br/><strong>Check 2: Is the Class Record Sheet locked?</strong><br/>• Go to Class Locks<br/>• Confirm class is marked 'APPROVED'<br/>• If not, approve it<br/><br/><strong>Check 3: Did you generate the report?</strong><br/>• Go to Archives<br/>• Click '+ Generate Report'<br/>• Select correct Class & Term<br/>• Report will include ALL approved marks<br/><br/><strong>If still not showing:</strong> Contact support with the student name, subject, and term.",
+      "role": ""
+    },
+    {
+      "id": 19,
+      "title": "What to Do If You're Blocked From the System",
+      "category": "General",
+      "tags": ["blocked", "access denied", "locked", "support"],
+      "content": "<strong>If you see 'Access Denied' or cannot login:</strong><br/><br/>You may have been temporarily blocked. Common reasons:<br/>• Payment overdue<br/>• Administrative decision by school<br/>• Account security issue<br/><br/><strong>Next steps:</strong><br/>1. <strong>Contact your Head Teacher</strong> (if you're a teacher)<br/>2. <strong>Contact PatricED Support</strong> via WhatsApp: +250 0792413898<br/>3. Provide your email and school name<br/>4. Once unblocked, you can re-register if needed<br/><br/><strong>Reregistration:</strong> After being unblocked, you can register again with a fresh start.",
+      "role": ""
+    },
+    {
+      "id": 20,
+      "title": "Monthly Test vs End of Term Exam - What's the Difference?",
+      "category": "Teachers",
+      "tags": ["assessment", "test", "exam", "monthly"],
+      "content": "<strong>Two types of assessments in PatricED:</strong><br/><br/><strong>📋 Monthly Test (Continuous):</strong><br/>• Recorded multiple times per term<br/>• Test 1, Test 2, Test 3, etc<br/>• Shows progress throughout term<br/>• Optional (based on your school's policy)<br/><br/><strong>📝 End of Term Exam:</strong><br/>• One exam per term (Term 1, 2, 3)<br/>• Locked once approved (cannot resubmit)<br/>• Heavily weighted in final grade<br/>• Required for all students<br/><br/><strong>How they combine on report:</strong><br/>Final Grade = (All Test Marks + Exam Mark) ÷ (Test Max + Exam Max) × 100%<br/><br/><strong>Tip:</strong> Tests show learning progress; exam shows final mastery.",
+      "role": "teacher"
+    }
+  ]
+}
